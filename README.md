@@ -1,11 +1,14 @@
 # PizzeriaApp - Avanzando hacia Android Studio (PMY2201)
 
 **Alumno:** Antonio Muñoz
+
 **Asignatura:** Desarrollo App Móviles I (PMY2201) - Duoc UC
+
 **Evaluación:** Actividad sumativa Experiencia 2, Semana 6 ("Avanzando hacia Android Studio")
+
 **Repositorio:** https://github.com/AntonioMunozDuoc/Exp2_S6_Desarrollo_App_Moviles_I
 
-Aplicación Android en Kotlin con Jetpack Compose para la gestión de una pizzería (clientes, productos y pedidos). Sobre la base modular de la semana 5 incorpora **animaciones Fade In/Out**, un **menú desplegable con íconos** y **notificaciones de progreso** conectadas al módulo de datos.
+Aplicación Android en Kotlin con Jetpack Compose para la gestión de una pizzería (clientes, productos y pedidos). Incorpora **animaciones Fade In/Out**, un **menú desplegable con íconos** y **notificaciones de progreso** conectadas al módulo de datos.
 
 ## Tecnologías
 
